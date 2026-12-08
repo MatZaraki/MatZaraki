@@ -24,7 +24,6 @@ Trabalho com validação e homologação de sistemas críticos, como a folha de 
 | Projeto | O que faz | Tecnologias |
 | --- | --- | --- |
 | **[Suporte de Transcrição](https://github.com/MatZaraki/suporte-de-transcricao)** | Transforma o áudio de reuniões e assembleias em texto, identificando quem falou o quê, e gera a ata organizada com IA. | Python, Streamlit, AssemblyAI, Gemini |
-| **[Coach Riot](https://github.com/MatZaraki/coach-riot)** | Painel que analisa as últimas partidas de TFT e League of Legends pela API oficial da Riot e dá dicas para melhorar. | Python, Streamlit, Riot API, pandas |
 | **[FITTRACK](https://github.com/MatZaraki/FITTRACK)** | Aplicativo web de acompanhamento de saúde: exercícios com estimativa de calorias, IMC, refeições, água e humor. | Python, Flask, Jinja2 |
 
 ## Formação
