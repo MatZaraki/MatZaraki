@@ -21,8 +21,10 @@ Trabalho com validação e homologação de sistemas críticos, como a folha de 
 
 ## Projetos
 
-- **[FITTRACK](https://github.com/MatZaraki/FITTRACK)**: aplicativo web de saúde.
-- **[Suporte de Transcrição](https://github.com/MatZaraki/Suporte-de-Transcri-o)**: transcreve falas de reuniões e assembleias com mais de uma pessoa (Python).
+| Projeto | O que faz | Tecnologias |
+| --- | --- | --- |
+| **[Suporte de Transcrição](https://github.com/MatZaraki/suporte-de-transcricao)** | Transforma o áudio de reuniões e assembleias em texto, identificando quem falou o quê, e gera a ata organizada com IA. | Python, Streamlit, AssemblyAI, Gemini |
+| **[FITTRACK](https://github.com/MatZaraki/FITTRACK)** | Aplicativo web de acompanhamento de saúde: exercícios com estimativa de calorias, IMC, refeições, água e humor. | Python, Flask, Jinja2 |
 
 ## Formação
 
