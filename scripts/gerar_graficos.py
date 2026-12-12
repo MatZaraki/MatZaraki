@@ -70,7 +70,7 @@ def grafico_linguagens(linguagens):
         corpo.append(f'<circle cx="{cx + 6}" cy="{cy - 5}" r="6" fill="{CORES.get(lang, SUAVE)}"/>'
                      f'<text x="{cx + 20}" y="{cy}" font-size="14" fill="{TEXTO}">{lang} '
                      f'<tspan fill="{SUAVE}">{100 * n / total:.1f}%</tspan></text>')
-    altura = 96 + ((len(itens) + 1) // 2) * 28
+    altura = max(134, 96 + ((len(itens) + 1) // 2) * 28)
     return card(largura, altura, "Linguagens mais usadas nos meus projetos", "".join(corpo))
 
 
