@@ -1,0 +1,37 @@
+name: Atualiza gráficos do perfil
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"   # toda segunda-feira, 06:17 em São Luís
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/gerar_graficos.py, .github/workflows/graficos.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  graficos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Linguagens e números
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/gerar_graficos.py
+
+      - name: Gráfico de contribuições (cobrinha)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/contribuicoes.svg?palette=github-dark&color_snake=#58A6FF&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+
+      - name: Salva se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || (git commit -m "Atualiza gráficos do perfil" && git push)
